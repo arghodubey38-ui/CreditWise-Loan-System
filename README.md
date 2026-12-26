@@ -1,11 +1,10 @@
-[README.md](https://github.com/user-attachments/files/36868958/README.md)
 # Credit Wise: Loan Approval Predictor
 
 A machine learning application that estimates whether a loan application is likely to be approved, based on the applicant's financial and personal profile. The project covers data cleaning, exploratory analysis, feature engineering, model comparison and an interactive Streamlit interface.
 
 ## Live Demo
 
-**Streamlit application:** _Link to be added_
+**Streamlit application:** https://creditwise-loan-approval-predictor-fynqykojud4wxhpblztc4g.streamlit.app/_
 
 <!-- Replace the line above with: **Streamlit application:** [Open Credit Wise](https://your-app-name.streamlit.app) -->
 
